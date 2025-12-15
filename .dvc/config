@@ -1,0 +1,6 @@
+# DVC configuration file .dvc/config
+[core]
+    remote = storage
+
+[remote "storage"]
+    url = s3://dsti-deeplearning-plantvillage-2025

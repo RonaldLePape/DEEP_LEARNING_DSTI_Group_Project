@@ -1,0 +1,6 @@
+outs:
+- md5: af99efd56828a8ca7e0f05b03c2ae775.dir
+  size: 342121581
+  nfiles: 20638
+  hash: md5
+  path: PlantVillage_preprocessed

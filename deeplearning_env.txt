@@ -1,0 +1,1 @@
+.\deeplearning_project\Scripts\Activate.ps1

@@ -1,0 +1,6 @@
+outs:
+- md5: 31c909856e0ac056305b3618173d1440.dir
+  size: 38022177
+  nfiles: 2196
+  hash: md5
+  path: PlantVillage_subset
